@@ -17,7 +17,8 @@ Open [http://localhost:3000](http://localhost:3000). Production commands are `np
 
 - `/` — overview and seeded product stories.
 - `/story/TZT-0001` — public provenance page. Unknown tags show a friendly recovery page.
-- `/studio` — register artisan and item drafts, add an optional YouTube story link, inspect connectivity and queue, sync, and print QR hangtags. Supported YouTube watch, short, and live links embed on registered item stories.
+- `/studio` — register individual artisan and item drafts, add an optional YouTube story link, and print QR hangtags.
+- `/catalog` — import up to 100 catalog products from CSV, validate and serialize each item, queue offline, sync and print QR labels in a batch. Supported YouTube watch, short, and live links embed on registered item stories.
 - `/pilot` — filter the 12-week seeded shop and SKU data and export the current view to CSV.
 
 ## Pilot data and offline behavior
