@@ -1,3 +1,10 @@
 @tailwind base;@tailwind components;@tailwind utilities;
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#F8F7F3;color:#1E2825;font-family:Arial,Helvetica,sans-serif}button,input,select,textarea{font:inherit}button{cursor:pointer}.pattern{background-image:radial-gradient(#d8a84e20 1px,transparent 1px);background-size:18px 18px}.serif{font-family:Georgia,'Times New Roman',serif}.progress{background:linear-gradient(90deg,#245447 0 40%,#d8a84e 40% 100%)}
+.hero-shell{background:linear-gradient(112deg,#f3eee4 0%,#f5f1e8 48%,#e8e4d8 100%)}
+.hero-grain{position:absolute;inset:0;opacity:.35;pointer-events:none;background-image:radial-gradient(#6e785d20 .7px,transparent .7px);background-size:8px 8px;mask-image:linear-gradient(90deg,#000 0%,transparent 72%)}
+.weave-art{background:linear-gradient(145deg,#c79564 0%,#9c6447 40%,#493d30 100%);overflow:hidden}
+.weave-art:before{content:"";position:absolute;inset:-20%;opacity:.8;background:repeating-linear-gradient(0deg,transparent 0 18px,#e2c18b 19px 22px,transparent 23px 35px),repeating-linear-gradient(90deg,transparent 0 31px,#342f27 32px 37px,transparent 38px 48px);transform:rotate(-13deg) scale(1.15);mask-image:radial-gradient(ellipse at 48% 45%,#000 0%,#000 53%,transparent 78%)}
+.weave-shape{position:absolute;width:75%;height:54%;left:13%;top:15%;border:2px solid #e4c99a;transform:rotate(-12deg);background:repeating-linear-gradient(0deg,transparent 0 13px,#e6ce9e 14px 16px,transparent 17px 27px),repeating-linear-gradient(90deg,transparent 0 25px,#72503a 26px 29px,transparent 30px 37px);clip-path:polygon(9% 0,100% 7%,93% 100%,0 89%);box-shadow:18px 20px 40px #241e1833}
+.weave-sun{position:absolute;width:130px;height:130px;right:11%;top:9%;border-radius:50%;background:#d7b56e;opacity:.76;box-shadow:0 0 70px #efd7a44d}
+.weave-ground{position:absolute;left:-10%;right:-10%;bottom:-28%;height:64%;background:repeating-linear-gradient(172deg,#403d31 0 15px,#c6a36a 16px 18px,#625440 19px 27px);transform:rotate(-4deg)}
 @media print{.no-print{display:none!important}body{background:white}.print-card{break-inside:avoid}}
